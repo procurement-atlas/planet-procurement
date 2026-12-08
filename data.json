@@ -75,5 +75,19 @@
 "title": "Kunden kräver PO-nummer på fakturan, men lagen gör det inte",
 "summary": "Ett PO-nummer är numret på kundens inköpsorder, och kunden använder det för att para ihop din faktura med sin beställning. Mervärdesskattelagen kräver inte numret på fakturan, men kundens beställning eller inköpsvillkor kan göra det. Kräver ordern eller kundens inköpsvillkor att fakturan bär PO-numret, avgör de villkoren om kunden får vänta med betalningen. Be beställaren om ... Läs mer",
 "published_at": "2026-11-28 07:08:00"
+},
+{
+"link": "https://www.orders.se/drojsmalsranta/",
+"domain": "orders.se",
+"title": "Dröjsmålsränta mellan företag ger också rätt till 450 kronor",
+"summary": "Betalar ett företag din faktura för sent har du rätt till dröjsmålsränta. Var förfallodagen bestämd i förväg, till exempel i avtalet, löper räntan från den dagen. Annars löper den från 30 dagar efter att du skickade fakturan, dock inte för tiden innan fakturan kom fram. Har ni inte avtalat en annan räntesats är räntan Riksbankens ... Läs mer",
+"published_at": "2026-12-07 12:46:00"
+},
+{
+"link": "https://www.orders.se/offert/",
+"domain": "orders.se",
+"title": "En offert binder dig tills kunden svarat eller tiden gått ut",
+"summary": "En offert är i regel ett erbjudande som binder dig. Kommer kundens ja fram inom den tid som gäller för offerten har ni ett avtal. Har du angett ett fast pris gäller det då även om dina egna kostnader har stigit, om offerten inte har ett villkor om prisjustering. Skriv alltid ett slutdatum i offerten. ... Läs mer",
+"published_at": "2026-12-07 03:30:41"
 }
 ]
