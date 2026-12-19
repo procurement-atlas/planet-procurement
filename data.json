@@ -110,5 +110,12 @@
 "title": "Kreditfaktura rättar felet när fakturan redan är skickad",
 "summary": "En faktura som du redan har skickat får du inte ändra i. Har du tagit fel timpris rättar du felet med en kreditfaktura som hänvisar till den ursprungliga fakturans nummer. Antingen krediterar du hela fakturan och skickar en ny med rätt pris, eller så rättar du bara mellanskillnaden med en ändringsfaktura. Enligt mervärdesskattelagen räknas kreditfakturan ... Läs mer",
 "published_at": "2026-12-17 13:05:00"
+},
+{
+"link": "https://www.orders.se/fakturamall/",
+"domain": "orders.se",
+"title": "Fakturamall för företag visar vad lagen och kunden kräver",
+"summary": "En faktura till ett annat företag ska innehålla de uppgifter som mervärdesskattelagen räknar upp, och för ett aktiebolag kräver aktiebolagslagen dessutom företagsnamn, säte och organisationsnummer. Det går lika bra att skriva fakturan i en mall som i ett faktureringsprogram. Är totalbeloppet högst 4 000 kronor inklusive moms räcker en förenklad faktura med färre uppgifter. Lagen ... Läs mer",
+"published_at": "2026-12-18 10:15:00"
 }
 ]
